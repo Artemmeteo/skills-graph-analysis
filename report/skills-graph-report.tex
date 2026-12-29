@@ -1,0 +1,60 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[a4paper,top=18mm,bottom=17mm,left=18mm,right=18mm,footskip=8mm]{geometry}
+\usepackage{fontspec}
+\usepackage[russian]{babel}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\IfFileExists{DejaVuSerif.ttf}{%
+  \setmainfont{DejaVuSerif.ttf}[BoldFont=DejaVuSerif-Bold.ttf]%
+}{%
+  \IfFontExistsTF{DejaVu Serif}{\setmainfont{DejaVu Serif}}{\setmainfont{Times New Roman}}%
+}
+\IfFileExists{DejaVuSansMono.ttf}{%
+  \setmonofont{DejaVuSansMono.ttf}[BoldFont=DejaVuSansMono-Bold.ttf]%
+}{%
+  \IfFontExistsTF{DejaVu Sans Mono}{\setmonofont{DejaVu Sans Mono}}{\setmonofont{Courier New}}%
+}
+
+\hypersetup{pdftitle={Инженерия данных. Обработка графовых данных},
+  pdfauthor={Щербаков Артём}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{plain}
+\urlstyle{tt}
+
+\begin{document}
+
+\vspace*{78pt}
+{\centering
+  {\fontsize{17.2}{21}\selectfont Инженерия данных\par}
+  \vspace{36pt}
+  {\fontsize{20.7}{25}\selectfont Обработка графовых данных\par}
+  \vspace{12pt}
+  Граф совместной встречаемости навыков Java-разработчиков\par
+  \vspace{55pt}
+  Щербаков Артём\par
+}
+
+\newpage
+
+{\bfseries\fontsize{17.2}{21}\selectfont Материалы работы\par}
+\vspace{12pt}
+
+Вся основная работа выполнена в Jupyter Notebook. В нём приведены исходные
+данные из ДЗ~3, код построения графа, визуализации и результаты сравнения
+найденных треугольников с десятью самыми частыми тройками навыков.
+Разбор пропущенной тройки и итоговые выводы представлены в разделах~7 и~8
+ноутбука.
+
+\vspace{14pt}
+\textbf{Репозиторий на GitHub}\par
+{\small\url{https://github.com/Artemmeteo/skills-graph-analysis}\par}
+
+\vspace{10pt}
+\textbf{Jupyter Notebook}\par
+{\small\url{https://github.com/Artemmeteo/skills-graph-analysis/blob/main/skills_graph.ipynb}\par}
+
+\end{document}
